@@ -18,3 +18,5 @@ https://subscription.packtpub.com/book/web_development/9781788299572/1/ch01lvl1s
 Template Forms Validation
 
 https://dzone.com/articles/template-driven-forms-in-angular
+
+https://codecraft.tv/courses/angular/components/content-projection/
