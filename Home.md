@@ -14,3 +14,7 @@ https://www.codingame.com/playgrounds/8012/angular-form-validation-example-tutor
 
 Cheat Sheet
 https://subscription.packtpub.com/book/web_development/9781788299572/1/ch01lvl1sec10/angular-cheat-sheet-overview-of-key-concepts
+
+Template Forms Validation
+
+https://dzone.com/articles/template-driven-forms-in-angular
