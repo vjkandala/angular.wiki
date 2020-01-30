@@ -1,4 +1,13 @@
 Basics of Angular : 
+Advantages over Jquery and Javascript : 
+
+1. Introduced Single way Binding/Two way Binding over document.getElementById.
+2. Angular is SPA(Single Page Application) designed around component based MVC architecture.
+3. Webpage in angular is build on components put together.
+
+
+4. 
+
 
 Video Reference :
 
