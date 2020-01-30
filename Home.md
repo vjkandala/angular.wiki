@@ -4,7 +4,8 @@ Advantages over Jquery and Javascript :
 1. Introduced Single way Binding/Two way Binding over document.getElementById.
 2. Angular is SPA(Single Page Application) designed around component based MVC architecture.
 3. Webpage in angular is build on components put together.
-
+    
+    image::https://drive.google.com/open?id=1v2_r2cyPYaD0Cr8q9dGx8lLaJxtq7jwn[Webpage]
 
 4. 
 
