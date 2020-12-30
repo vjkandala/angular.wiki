@@ -10,3 +10,7 @@ Structure :
 
 * package.json - Dependency 
 * angular.json - to run angular 
+
+Flow of Angular 
+
+-> index.html -> main.ts(bootstrap will be picked) -> app module(bootstrap mentions component) -> app component will be rendered
