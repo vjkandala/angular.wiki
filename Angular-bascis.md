@@ -14,3 +14,11 @@ Structure :
 Flow of Angular 
 
 -> index.html -> main.ts(bootstrap will be picked) -> app module(bootstrap mentions component) -> app component will be rendered
+
+Components :
+
+Three ways selectors can be chosen : 
+
+1. <app-root></app-root>
+2. <div class='app-root'></div>
+3. In component decorator - @component - selector = [app-root] and in the HTML - <div app-root></div> 
