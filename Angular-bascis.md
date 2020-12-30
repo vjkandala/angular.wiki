@@ -5,3 +5,8 @@ Angular Architecuture : Angular application is module in nature and collection o
 * Directives - Component,Structure(*ngIf,*ngFor) and Attribute(ngClass,ngStyle) 
 * Services - Logic not related to view 
 * Routers - Navigation
+
+Structure : 
+
+* package.json - Dependency 
+* angular.json - to run angular 
