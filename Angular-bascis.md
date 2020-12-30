@@ -1,7 +1,7 @@
 Angular Architecuture : Angular application is module in nature and collection of modules 
 
 * Modules - export and import of other modules
-* Components - Metadata and class 
+* Components - Metadata(Decorator) and class(Typescript) and Template(html)
 * Directives - Component,Structure(*ngIf,*ngFor) and Attribute(ngClass,ngStyle) 
 * Services - Logic not related to view 
 * Routers - Navigation
