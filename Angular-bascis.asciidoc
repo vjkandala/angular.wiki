@@ -59,3 +59,13 @@ Binding :
 
   app.module = providers - register your services
   injecting through constructor
+
+* Routing and Navigation
+* * AppRoutingModule - import, <router-outlet></router-outlet>,
+    app-routing.module.ts -- const =
+const routes: Routes = [
+    { path: '', component = "component-name"},
+    { path: '**', redirectTo: 'not-found' }
+];
+
+
