@@ -53,3 +53,6 @@ Binding :
 
      parent component 
      <app-test (childEmitter)="message=$event" [test]=name></app-test> --- $event is important
+
+* Pipes - Transform the data before displaying the data in the view
+* * 
