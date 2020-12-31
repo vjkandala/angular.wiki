@@ -22,3 +22,11 @@ Three ways selectors can be chosen :
 1. <app-root></app-root>
 2. <div class='app-root'></div>
 3. In component decorator - @component - selector = [app-root] and in the HTML - <div app-root></div> 
+
+Binding :
+One way Binding
+* String Interpolation = {{test}}
+* Event Binding - (click)
+* property Binding - [id] - <input type = text [id] = test>
+Two way Binding 
+* [(ngModel)] = text
