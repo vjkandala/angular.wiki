@@ -33,6 +33,7 @@ Binding :
 
 * Component Interaction 
 * * Parent to Child using @input - 
+
           html
             <app-test [test]=name></app-test>
 
