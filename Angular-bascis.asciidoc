@@ -34,9 +34,22 @@ Binding :
 * Component Interaction 
 * * Parent to Child using @input - 
 
-          html
+          html - parent
             <app-test [test]=name></app-test>
+           
+           child component 
+           @input(test) public name; 
+            
 
 
 
-* * Child to Parent using @output - 
+* * Child to Parent using @output - Using eventEmitter 
+     child component 
+     @output public childEmitter  = new Eventemitter();
+
+     fireEvent(){
+     this.childEmitter.emit('messagge');
+     }
+
+     parent component 
+     <app-test (childEmitter)="message=$event" [test]=name></app-test> --- $event is important
