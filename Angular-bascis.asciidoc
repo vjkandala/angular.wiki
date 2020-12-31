@@ -62,11 +62,11 @@ Binding :
 
 * Routing and Navigation
 
-AppRoutingModule - import, <router-outlet></router-outlet>,
+  AppRoutingModule - import, <router-outlet></router-outlet>,
     app-routing.module.ts -- const =
-const routes: Routes = [
+    const routes: Routes = [
     { path: '', component = "component-name"},
     { path: '**', redirectTo: 'not-found' }
-];
+ ];
 
 
