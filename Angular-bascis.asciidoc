@@ -74,5 +74,13 @@ Binding :
  2. this.route.navigate("/test")
  3. routes = {path = 'edit/:id'} - we are passing the Id 
  4. to read this Id we need activatedRoute - this.route.snapshot.paramMap.get('id') and to initialise this activateROute we need to initialise in contructor 
+ 5. Child Route - const routes: Routes = [
+    { path: '', component = "component-name",
+     children = [{
+       path: 'test1',component="" .....
+}]
+    },
+    { path: '**', redirectTo: 'not-found' } -- wildcard route and should be last 
+ ];
 
 
