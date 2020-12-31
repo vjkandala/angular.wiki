@@ -30,3 +30,12 @@ Binding :
 * * property Binding - [id] - <input type = text [id] = test>
 * Two way Binding 
 * * [(ngModel)] = text - import formsModule required
+
+* Component Interaction 
+* * Parent to Child using @input - 
+          html
+            <app-test [test]=name></app-test>
+
+
+
+* * Child to Parent using @output - 
