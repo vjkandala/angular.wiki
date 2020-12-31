@@ -61,6 +61,7 @@ Binding :
   injecting through constructor
 
 * Routing and Navigation
+
 AppRoutingModule - import, <router-outlet></router-outlet>,
     app-routing.module.ts -- const =
 const routes: Routes = [
