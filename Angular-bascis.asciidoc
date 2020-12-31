@@ -66,7 +66,8 @@ Binding :
     app-routing.module.ts -- const =
     const routes: Routes = [
     { path: '', component = "component-name"},
-    { path: '**', redirectTo: 'not-found' }
+    { path: '**', redirectTo: 'not-found' } -- wildcard route and should be last 
  ];
+ Component - AppRoutingModule provides <a routerLink = "/test" routerLinkActive="css class" >
 
 
