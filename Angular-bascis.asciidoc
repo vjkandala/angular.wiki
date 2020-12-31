@@ -69,5 +69,10 @@ Binding :
     { path: '**', redirectTo: 'not-found' } -- wildcard route and should be last 
  ];
  Component - AppRoutingModule provides <a routerLink = "/test" routerLinkActive="css class" >
+ Routing via ts : 
+ 1. contructort(route:Routing)
+ 2. this.route.navigate("/test")
+ 3. routes = {path = 'edit/:id'} - we are passing the Id 
+ 4. to read this Id we need activatedRoute - this.route.snapshot.paramMap.get('id') and to initialise this activateROute we need to initialise in contructor 
 
 
