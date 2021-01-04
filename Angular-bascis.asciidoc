@@ -128,7 +128,9 @@ Binding :
 
 * Observables 
 
-  1. Observables is stream of data and its next level of Promise and callback
+  1. Observables is stream of data and its next level of Promise and callback 
+     Difference between Promise and Observable - Observables has 3 call backs(success, 
+     error, complete) but in case of promise we have only finish/complete
 
   2. Provided by RX Team not angular and it is used in eventEmitter, Routing 
   and HttpService, we need to install via rxjs
