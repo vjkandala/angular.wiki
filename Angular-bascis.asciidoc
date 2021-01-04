@@ -200,7 +200,12 @@ Binding :
 * Guard the Route
   
   Types of Guard : 
-  1. CanActivate
+  1. CanActivate ex :  {
+    path: '',
+    loadChildren: () => import('./layout/layout.module').then(m => m.LayoutModule),  --Lazy
+    canActivate: [AuthGuard],  -- ng generate guard AuthGuard - way to create 
+    canActivateChild: [AccessChildGuard] -- safe guarding the child route
+  }
   2. canActivateChild
-  3. CanDeactivate
-  4. canLoad
+  3. CanDeactivate - while leave page(Do we need to leave or not), we will use this
+  4. canLoad - Restricting to load the webpage unless untill authentication is done
