@@ -128,8 +128,10 @@ Binding :
 
 * Observables 
 
-  1. Provided by RX Team not angular and it is used in eventEmitter, Routing 
+  1. Observables is stream of data and its next level of Promise and callback
+
+  2. Provided by RX Team not angular and it is used in eventEmitter, Routing 
   and HttpService, we need to install via rxjs
 
-  2. this.serviceName.subscribe((success) => {},(error) => {}, () => {}) - Last one is 
+  3. this.serviceName.subscribe((success) => {},(error) => {}, () => {}) - Last one is 
    when complete the process this block will be executed
