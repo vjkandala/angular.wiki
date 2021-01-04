@@ -196,3 +196,11 @@ Binding :
    7. ng-valid-key One key for each validation. Example: ng-valid-required, 
       useful when there are more than one thing that must be validated
    8. ng-invalid-key Example: ng-invalid-required
+
+* Guard the Route
+  
+  Types of Guard : 
+  1. CanActivate
+  2. canActivateChild
+  3. CanDeactivate
+  4. canLoad
