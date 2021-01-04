@@ -181,3 +181,6 @@ Binding :
      To enable FormControl to be created: ex : <input type="text" name="test1" ngModel #user="ngModel">
        1)use ngModel in your element
        2)use name attribute
+  2. Reactive Forms
+     Here we will be creating everything in the ts file.
+     https://www.youtube.com/watch?v=etJRjnc8Uk8&list=PLz3tfFZQiVMAgCB_JDDgjr3GIE0F5avn2&index=35&ab_channel=ProgrammingwithKarthik 
