@@ -63,6 +63,7 @@ Binding :
                  }
                 }
                 <input type="text" value={{test | customPipe="**"}}> -- ** is args
+                ng g pipe customPipe - custome file to generate file
 
 * Dependency Injection - 
 
