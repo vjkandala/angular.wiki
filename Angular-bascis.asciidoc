@@ -140,3 +140,29 @@ Binding :
 
   3. this.serviceName.subscribe((success) => {},(error) => {}, () => {}) - Last one is 
    when complete the process this block will be executed
+
+*  Life Cycle Hooks
+   
+   1. ngOnChanges - First in the lifecycle and the first one
+   Whenever the input properties @Input  changes
+
+   2. ngOnInit - Once.
+   when the component is intialised.
+
+   3. ngDoCheck - During every digest cycle run.
+   Changes what Angular will not detect
+
+   4. ngAfterContentInit - Once. After the content is injected by the 
+   parent through ng-content. @ContentChild available
+
+   5. ngAfterContentCheck - Everytime when the content inserted is Checked
+   By Angular.
+
+   6. ngAfterViewInit - Once. After the component and child Views are 
+   Intialized. @ViewChild is available
+
+   7. ngAfterViewCheck - Everytime the created Component and Child View
+   is checked by Angular.
+
+   8. ngOnDestroy - Once.Any Cleanup Tasks.
+   when the component is Destroyed
