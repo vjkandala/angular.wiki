@@ -166,3 +166,8 @@ Binding :
 
    8. ngOnDestroy - Once.Any Cleanup Tasks.
    when the component is Destroyed
+
+* Types of Forms : Template and Reactive Forms
+
+  1. Template Forms 
+     * 
