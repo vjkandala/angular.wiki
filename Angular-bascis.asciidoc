@@ -55,6 +55,7 @@ Binding :
      <app-test (childEmitter)="message=$event" [test]=name></app-test> --- $event is important
 
 * Pipes - Transform the data before displaying the data in the view
+  
   Inbuilt Pipes - DatePipe, uppercasePipe,LowerCasePipe
   Custom Pipe - @pipe({name : custompipe}) 
                 export class customPipe implements PipeTransform {
@@ -62,6 +63,7 @@ Binding :
                  }
                 }
                 <input type="text" value={{test | customPipe="**"}}> -- ** is args
+
 * Dependency Injection - 
 
   app.module = providers - register your services
