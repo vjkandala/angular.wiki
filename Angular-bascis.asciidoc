@@ -184,6 +184,7 @@ Binding :
   2. Reactive Forms
      Here we will be creating everything in the ts file.
      https://www.youtube.com/watch?v=etJRjnc8Uk8&list=PLz3tfFZQiVMAgCB_JDDgjr3GIE0F5avn2&index=35&ab_channel=ProgrammingwithKarthik 
+
 *  Validation
  
    1. ng-untouched The field has not been touched yet
