@@ -184,3 +184,14 @@ Binding :
   2. Reactive Forms
      Here we will be creating everything in the ts file.
      https://www.youtube.com/watch?v=etJRjnc8Uk8&list=PLz3tfFZQiVMAgCB_JDDgjr3GIE0F5avn2&index=35&ab_channel=ProgrammingwithKarthik 
+*  Validation
+ 
+   1. ng-untouched The field has not been touched yet
+   2. ng-touched The field has been touched
+   3. ng-pristine The field has not been  modified yet
+   4. ng-dirty The field has been modified
+   5. ng-valid The field content is valid
+   6. ng-invalid The field content is not valid
+   7. ng-valid-key One key for each validation. Example: ng-valid-required, 
+      useful when there are more than one thing that must be validated
+   8. ng-invalid-key Example: ng-invalid-required
