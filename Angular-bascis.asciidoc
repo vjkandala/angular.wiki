@@ -83,4 +83,14 @@ Binding :
     { path: '**', redirectTo: 'not-found' } -- wildcard route and should be last 
  ];
 
-
+* Create Custom Directive
+ 
+  Step 1 : @directive({selector : [test]})
+           export class abc {
+           contructor(public elementRef:ElementRef){
+           } 
+           ngOninit(){
+            this.elementRef.nativeElement.style.backgroundColor : 'red';
+           }
+           }
+  Step 2 : <input type="text" value="xyz" test>
