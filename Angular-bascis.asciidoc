@@ -69,6 +69,14 @@ Binding :
 
   app.module = providers - register your services
   injecting through constructor
+  @injectable
+  export class AService {
+  }
+  ng g service AService 
+  
+  Two places can be injected : 
+  @ngModule : {Provider:[Aservice]}
+  @component({Provider:[Aservice]})
 
 * Routing and Navigation
 
