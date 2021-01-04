@@ -94,3 +94,15 @@ Binding :
            }
            }
   Step 2 : <input type="text" value="xyz" test>
+  Step 3 : Without ElementRef follow below code 
+           @HostBinding('style.backgroundColor') color : string ---will bind the property to the host element, If a binding changes, HostBinding will 
+           update the host element.
+
+           @HostListener('mouseenter') setMouseEnter(){ --- Declares a host listener. Angular will invoke the decorated method when the host element 
+           emits the specified event.
+            this.color = 'red';
+           }
+        
+           ngOnInit(){
+           color = 'red';
+           }
