@@ -172,19 +172,11 @@ Binding :
   1. Template Forms 
      
     NgForm - top-level Form Group Instance
-
     FormControl - Value and validation status of individual forms
-
     FormGroup - tracks the value and validity state of Form Control
-
     To enable FormGroup to be created:
-
        1) import FormsModel
-
        2) use form in your html
-
      To enable FormControl to be created:
-
        1)use ngModel in your element
-
        2)use name attribute
